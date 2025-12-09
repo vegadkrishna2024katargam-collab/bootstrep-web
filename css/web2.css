@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+header .header-top h1{
+    font-size: 30px;
+    font-family: "Raleway", sans-serif;
+}
+header .header-top nav ul li{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+}
+/* section-start */
+section .hero-section{
+    padding: 80px 0;
+}
+section .hero-section .cont span{
+    background-color: #d5e9df;
+    color: #077f46;
+    padding: 15px 25px;
+    font-family: "Roboto", sans-serif;
+    border: 2px solid#add4c1;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+section .hero-section .cont h1{
+    font-family: "Raleway", sans-serif;
+    font-size: 51px;
+}
+section .hero-section .cont p{
+     font-family: "Roboto", sans-serif;
+
+}
+section .hero-section  .form .card{
+     box-shadow: 0 0px 50px rgba(0 0 0 /0.1);
+     padding: 30px;
+     border-radius: 20px;
+}
+section .hero-section  .form .card h3{
+    font-family: "Raleway", sans-serif;
+}
+section .hero-section .form p{
+    font-family: "Roboto", sans-serif;
+}
+section .hero-section .form form{
+    gap: 30px;
+}
+section .hero-section .form form .form-name{
+    font-family: "Roboto", sans-serif;
+}
+section .hero-section .form form .form-name span{
+    font-weight: 700;
+}
+section .hero-section .form form .form-name input{
+    padding: 15px 85px 15px 35px;
+    border-radius: 10px;
+    font-size: 15px;
+}
+section .hero-section .form form .form-name i{
+    left: 10px;
+    top: 43px;
+}
+section .hero-section .form form .form-name select{
+    padding: 17px 119px 15px 35px;
+    border-radius: 10px;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+section .hero-section .form form .form-name .price{
+     padding: 17px 105px 15px 35px;
+    border-radius: 10px;
+    font-size: 15px;
+}
+section .hero-section .form  button{
+    border-radius: 10px;
+}
+section .hero-section .expreance{
+     background-color: white;
+    padding: 20px;
+}
+section .hero-section .expreance .num{
+    color: #077f46;
+}
+section .hero-section img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+section .hero-section .img .img1{
+    width: 100%;
+    max-width: 29%;
+    height: 133px;
+    object-fit: cover;
+    border: 3px solid #fff;
+    position: absolute;
+    top: -390px;
+    right: -38px;
+
+}
+section .hero-section .img .img2{
+    width: 100%;
+    max-width: 25%;
+    height: 115px;
+    object-fit: cover;
+    border: 3px solid #fff;
+    position: absolute;
+    right: -26px;
+    top: -231px;
+}
+section .agent-card .card {
+    box-shadow: 0 0px 50px rgba(0 0 0 /0.1);
+    border-radius: 20px;
+    width: 80%;
+}
+section .agent-card .card img{
+    width: 100%;
+    max-width: 60px;
+    height: 60px;
+    border:3px solid #077f46;
+
+}
+section .agent-card .card .card-body h4{
+    font-family:"Raleway", sans-serif ;
+    font-size: 16px;
+}
+section .agent-card .card .card-body p{
+    font-family:"Roboto", sans-serif ;
+    font-size: 15px;
+}
+section .agent-card .card .card-body .rating  i{
+    font-size: 14px;
+
+}
+section .agent-card .card .card-body .rating span{
+    font-size: 14px;
+    font-weight: 600;
+
+}
+section .agent-card .card  button{
+    width: 40px;
+    height: 40px;
+}

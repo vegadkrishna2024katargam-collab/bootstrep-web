@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+/* header-start */
+header .header-top{
+    padding: 15px 0;
+    background-color: #136ad5;
+}
+header .header-top-left h1{
+    font-family: "Raleway", sans-serif;
+    font-size: 30px;
+}
+header .header-top-center ul li a{
+    font-family: "Ubuntu", sans-serif;
+}
+header .header-top-center ul li a::after{
+    content: "";
+    position: absolute;
+    width:0%;
+    border-bottom: 2px solid #ffffff;
+    bottom: 0;
+    left: 0;
+    transform:0%nslateX(-50px);
+    transition: 1s;
+}
+header .header-top-center ul li a:hover::after{
+    width: 100%;
+}
+header .header-top-center ul  ul{
+    display: none;
+}
+header .header-top-center ul li:hover > ul{
+    display: block;
+}
+header .header-top-center ul li .dropdown-item:hover{
+    color: #136ad5;
+}
+header .header-top-center ul  .dro-1{
+    position: absolute;
+    left: -178px;
+    top: 0;
+    display: none;
+}
+header .header-top-right a{
+    border: 1px solid #438de7;
+    background-color: #2e80e4;
+    padding: 10px 25px;
+}
+/* section-start */
+/* hero-section */
+section .hero-section{
+    padding: 120px 0;
+}
+section .hero-section h2{
+    color: #223a58;
+    font-size: 56px;
+    font-family: "Raleway", sans-serif;
+} 
+section .hero-section p{
+    color: grey;
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+}
+section .hero-section .hero-stats .hero-num{
+    
+}
